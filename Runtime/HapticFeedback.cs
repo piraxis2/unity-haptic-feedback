@@ -3,7 +3,7 @@ using UnityEngine;
 using System.Runtime.InteropServices;
 #endif
 
-namespace BeeStation.Haptic
+namespace Simple.Haptic
 {
     public static class HapticFeedback
     {
@@ -106,7 +106,7 @@ namespace BeeStation.Haptic
         public static void Trigger(HapticType type)
         {
 #if UNITY_EDITOR
-            // Debug.Log($"[BeeStation.Haptic] Trigger: {type}");
+            // Debug.Log($"[Simple.Haptic] Trigger: {type}");
 #elif UNITY_IOS
             switch (type)
             {

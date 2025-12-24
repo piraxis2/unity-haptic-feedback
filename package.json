@@ -1,7 +1,7 @@
 {
-  "name": "com.beestation.haptic",
+  "name": "com.simple.haptic",
   "version": "1.0.0",
-  "displayName": "BeeStation Haptic Feedback",
+  "displayName": "Simple Haptic Feedback",
   "description": "A lightweight haptic feedback system for Unity (iOS Taptic Engine & Android VibrationEffect support).",
   "unity": "2021.3",
   "keywords": [
@@ -12,7 +12,7 @@
     "feedback"
   ],
   "author": {
-    "name": "BeeStation",
-    "email": "dev@beestation.com"
+    "name": "Developer",
+    "email": "dev@example.com"
   }
 }

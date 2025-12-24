@@ -1,6 +1,6 @@
 {
-    "name": "BeeStation.Haptic",
-    "rootNamespace": "BeeStation.Haptic",
+    "name": "Simple.Haptic",
+    "rootNamespace": "Simple.Haptic",
     "references": [],
     "includePlatforms": [],
     "excludePlatforms": [],

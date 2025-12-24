@@ -1,4 +1,4 @@
-# BeeStation Haptic Feedback
+# Simple Haptic Feedback
 
 A lightweight, drop-in haptic feedback solution for Unity.
 Supports iOS Taptic Engine (via `UIImpactFeedbackGenerator`) and Android Vibration (Standard & Predefined Effects).
@@ -13,13 +13,13 @@ Supports iOS Taptic Engine (via `UIImpactFeedbackGenerator`) and Android Vibrati
 ### via Unity Package Manager (Git URL)
 1. Open Unity Package Manager.
 2. Click the `+` icon -> "Add package from git URL...".
-3. Enter your repository URL (e.g., `https://github.com/your-username/com.beestation.haptic.git`).
+3. Enter your repository URL (e.g., `https://github.com/your-username/simple-haptic.git`).
 
 ## Usage
 
 1. Import the namespace:
    ```csharp
-   using BeeStation.Haptic;
+   using Simple.Haptic;
    ```
 
 2. Trigger haptic feedback:
