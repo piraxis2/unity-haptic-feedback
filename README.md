@@ -13,7 +13,7 @@ Supports iOS Taptic Engine (via `UIImpactFeedbackGenerator`) and Android Vibrati
 ### via Unity Package Manager (Git URL)
 1. Open Unity Package Manager.
 2. Click the `+` icon -> "Add package from git URL...".
-3. Enter your repository URL (e.g., `https://github.com/your-username/simple-haptic.git`).
+3. Enter your repository URL (e.g., `https://github.com/piraxis2/unity-haptic-feedback`).
 
 ## Usage
 
